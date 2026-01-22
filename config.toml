@@ -1,0 +1,5 @@
+# Server bind address (host/interface to listen on)
+bind_address = "0.0.0.0"
+
+# HTTP/WebSocket port
+web_port = 8080
